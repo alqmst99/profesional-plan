@@ -99,10 +99,12 @@
   function basePrice(plan, config, currency) {
     const settings = config.currency || {};
     const selected = currency || selectedCurrency(config);
-    if (selected === settings.argentina) {
-      return roundAmount(Number(plan.price) * Number(settings.arsPerUsd), selected, config);
+    const configuredPrice = selected === settings.argentina ? plan.priceARS : plan.price;
+    const amount = Number(configuredPrice);
+    if (!Number.isFinite(amount) || amount <= 0) {
+      throw new Error(`Missing ${selected} price for offer ${plan.id}`);
     }
-    return Number(plan.price);
+    return roundAmount(amount, selected, config);
   }
 
   function currentPrice(plan, config, currency) {
@@ -288,11 +290,10 @@
       {
         name: 'Pet shop · product catalog',
         esName: 'Pet shop · catálogo de productos',
-        image: 'https://images.pexels.com/photos/38587869/pexels-photo-38587869.jpeg?auto=compress&cs=tinysrgb&w=960',
+        image: `${path}assets/images/service-2.png`,
         alt: 'A dog and a cat outside a neighborhood shop',
         esAlt: 'Un perro y un gato frente a una tienda de barrio',
-        href: 'https://alqmst99.github.io/Pet_Shop/pages/catalogo.html',
-        photo: './assets/images/service-2.png'
+        href: 'https://alqmst99.github.io/Pet_Shop/pages/catalogo.html'
       }
     ];
     examples.forEach(example => {
@@ -309,13 +310,7 @@
       projectLink.target = '_blank';
       projectLink.rel = 'noopener noreferrer';
       projectLink.textContent = language() === 'es' ? example.esName : example.name;
-      const photoCredit = document.createElement('a');
-      photoCredit.className = 'offer-example-credit';
-      photoCredit.href = example.photo;
-      photoCredit.target = '_blank';
-      photoCredit.rel = 'noopener noreferrer';
-      photoCredit.textContent = 'Photo: Pexels';
-      caption.append(projectLink, photoCredit);
+      caption.append(projectLink);
       figure.append(image, caption);
       gallery.append(figure);
     });

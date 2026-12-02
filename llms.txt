@@ -1,12 +1,12 @@
 # FSTail Solutions
-> FSTail Solutions is a technology development studio from Santa Fe, Argentina, building online product catalogs and stores for entrepreneurs, websites, maintenance and custom software.
+> FSTail Solutions is a brand used by Nahuel Pierini and Anaclara Ferrando, individual digital-service providers based in Santa Fe, Argentina. The brand is not a separate incorporated company. Services are delivered remotely in Argentina and the United States.
 
 ## About
-FSTail Solutions builds modern web platforms, landing pages, full websites and ongoing maintenance. Clean code, precise design, measurable results. Founded in Santa Fe, Argentina. Team: Nahuel Pierini (Full Stack) and Anaclara Ferrando (Backend).
+FSTail Solutions provides online catalogs and stores, landing pages, websites, maintenance and custom software. The service providers are Nahuel Pierini (Full Stack) and Anaclara Ferrando (Backend), working remotely from Santa Fe, Argentina.
 
 ## Main pages
 - [Home](https://alqmst99.github.io/profesional-plan/): Services overview, projects and contact CTA
-- [About](https://alqmst99.github.io/profesional-plan/pages/about.html): Team and company story
+- [About](https://alqmst99.github.io/profesional-plan/pages/about.html): Team and background
 - [Services](https://alqmst99.github.io/profesional-plan/pages/service.html): Online catalogs and stores for entrepreneurs, landing pages, full websites and maintenance
 - [Projects](https://alqmst99.github.io/profesional-plan/pages/projects.html): Portfolio of client work
 - [Contact](https://alqmst99.github.io/profesional-plan/pages/contact.html): Start a project
@@ -23,9 +23,9 @@ FSTail Solutions builds modern web platforms, landing pages, full websites and o
 ## Contact
 - Email: fstailsolution@gmail.com
 - WhatsApp: +54 9 342 542-8918
-- Location: Santa Fe, Argentina
-- Address: 4073 Pasaje J E Galisteo, Santa Fe, Argentina
+- Location: Santa Fe, Argentina; remote services in Argentina and the United States
+- No public customer office; residential street address is not a service location
 
 ## Legal
-- [Privacy Policy](https://alqmst99.github.io/profesional-plan/pages/policy.html)
-- [Terms & Conditions](https://alqmst99.github.io/profesional-plan/pages/terms.html)
+- [Privacy Notice](https://alqmst99.github.io/profesional-plan/pages/policy.html)
+- [Service Terms](https://alqmst99.github.io/profesional-plan/pages/terms.html)

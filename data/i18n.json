@@ -9,9 +9,13 @@
       "contact": { "en": "Contact", "es": "Contacto" }
     },
     "menu": { "en": "Menu", "es": "Menú" },
+    "language": { "en": "Language", "es": "Idioma" },
+    "primaryNav": { "en": "Primary navigation", "es": "Navegación principal" },
+    "mobileNav": { "en": "Mobile navigation", "es": "Navegación móvil" },
     "footerNav": { "en": "Navigation", "es": "Navegación" },
     "footerLegal": { "en": "Legal", "es": "Legal" },
     "footerContact": { "en": "Contact", "es": "Contacto" },
+    "skipToMain": { "en": "Skip to main content", "es": "Saltar al contenido principal" },
     "privacy": { "en": "Privacy Policy", "es": "Política de Privacidad" },
     "terms": { "en": "Terms & Conditions", "es": "Términos y Condiciones" },
     "footerDesc": {
@@ -22,9 +26,13 @@
       "en": "We build efficient, tailor-made digital solutions. Modern design, reliable technology and precise execution in every project.",
       "es": "Construimos soluciones digitales eficientes y a medida. Diseño moderno, tecnología confiable y ejecución precisa en cada proyecto."
     },
+    "remoteService": {
+      "en": "Remote services from Santa Fe, Argentina",
+      "es": "Servicios remotos desde Santa Fe, Argentina"
+    },
     "footerCopy": {
-      "en": "© 2025 FSTail Solutions — All rights reserved.",
-      "es": "© 2025 FSTail Solutions — Todos los derechos reservados."
+      "en": "© 2026 FSTail Solutions — All rights reserved.",
+      "es": "© 2026 FSTail Solutions — Todos los derechos reservados."
     },
     "hours": { "en": "Mon–Fri 09:00–18:00", "es": "Lun–Vie 09:00–18:00" },
     "backHome": { "en": "Back to home", "es": "Volver al inicio" },
@@ -38,7 +46,7 @@
     "seeDemo": { "en": "See demo →", "es": "Ver demo →" }
   },
   "offers": {
-    "label": { "en": "Limited-time offers", "es": "Ofertas por tiempo limitado" },
+    "label": { "en": "Current offers", "es": "Ofertas vigentes" },
     "title": {
       "en": "A little more room<br>to <em>get started.</em>",
       "es": "Un impulso para<br><em>empezar.</em>"
@@ -46,12 +54,12 @@
   },
   "index": {
     "title": {
-      "en": "FSTail Solutions — Web Development & Digital Solutions in Santa Fe",
-      "es": "FSTail Solutions — Desarrollo Web y Soluciones Digitales en Santa Fe"
+      "en": "FSTail Solutions — Web Development for Argentina & the U.S.",
+      "es": "FSTail Solutions — Desarrollo Web en Argentina y Estados Unidos"
     },
     "metaDesc": {
-      "en": "Product catalogs and online stores for entrepreneurs, plus landing pages, websites and custom software from Santa Fe, Argentina.",
-      "es": "Catálogos de productos y tiendas online para emprendedores, además de landing pages, sitios web y software a medida desde Santa Fe, Argentina."
+      "en": "Remote web development, online catalogs and digital services for businesses in Argentina and the United States.",
+      "es": "Desarrollo web remoto, catálogos online y soluciones digitales para negocios de Argentina y Estados Unidos."
     },
     "heroEyebrow": { "en": "Santa Fe, Argentina", "es": "Santa Fe, Argentina" },
     "heroHeadline": {
@@ -191,8 +199,8 @@
       "es": "Tiendas online y catálogos para emprendedores | FSTail Solutions"
     },
     "metaDesc": {
-      "en": "Online product catalogs and stores for entrepreneurs, with category filters, cart and WhatsApp orders. Also landing pages, full websites and maintenance in Argentina.",
-      "es": "Catálogos de productos y tiendas online para emprendedores, con filtros, carrito y pedidos por WhatsApp. También landing pages, sitios web y mantenimiento."
+      "en": "Remote online store, website and maintenance services for businesses in Argentina and the United States.",
+      "es": "Tiendas online, sitios web y mantenimiento remoto para negocios de Argentina y Estados Unidos."
     },
     "label": { "en": "Our services", "es": "Nuestros servicios" },
     "heroTitle": {
@@ -203,15 +211,31 @@
       "en": "Online catalogs for entrepreneurs, websites and ongoing support, scoped to what your business needs.",
       "es": "Catálogos online para emprendedores, sitios web y soporte continuo según lo que tu negocio necesita."
     },
+    "areaLabel": { "en": "Where we work", "es": "Dónde trabajamos" },
+    "areaTitle": {
+      "en": "Remote support,<br><em>across two markets.</em>",
+      "es": "Trabajo remoto,<br><em>en dos mercados.</em>"
+    },
+    "areaArgentina": {
+      "en": "Argentina: Santa Fe, Buenos Aires and its metro area, Córdoba, Rosario, Mendoza, La Plata, Mar del Plata and Tucumán.",
+      "es": "Argentina: Santa Fe, Buenos Aires y su área metropolitana, Córdoba, Rosario, Mendoza, La Plata, Mar del Plata y Tucumán."
+    },
+    "areaUnitedStates": {
+      "en": "United States: Colorado Springs; the Austin–San Antonio corridor (New Braunfels and Kyle); Dallas–Fort Worth (Celina, Prosper and McKinney); Orlando (Winter Garden and Clermont); Raleigh (Apex and Wake Forest); and Indianapolis.",
+      "es": "Estados Unidos: Colorado Springs; el corredor Austin–San Antonio (New Braunfels y Kyle); Dallas–Fort Worth (Celina, Prosper y McKinney); Orlando (Winter Garden y Clermont); Raleigh (Apex y Wake Forest); e Indianápolis."
+    },
+    "areaRemoteNote": {
+      "en": "Projects are delivered remotely from Santa Fe, Argentina. We do not have offices or in-person service locations in these cities.",
+      "es": "Los proyectos se realizan de forma remota desde Santa Fe, Argentina. No tenemos oficinas ni atención presencial en estas ciudades."
+    },
     "catalogAlt": {
       "en": "Pet shop online catalog service example",
       "es": "Ejemplo del servicio de catálogo online para mascotas"
     },
     "bannerAlt": {
-      "en": "Dual-monitor web design workspace",
-      "es": "Espacio de trabajo de diseño web con dos monitores"
+      "en": "Web development workspace",
+      "es": "Espacio de trabajo de desarrollo web"
     },
-    "photoCredit": { "en": "Photo by Tranmautritam / Pexels", "es": "Foto de Tranmautritam / Pexels" },
     "startingAt": { "en": "Starting at", "es": "Desde" },
     "askQuote": { "en": "Ask for a quote", "es": "Pedir presupuesto" },
     "catalogLabel": { "en": "01 — Online catalog & store", "es": "01 — Catálogo y tienda online" },
@@ -380,10 +404,17 @@
       "en": "Choose a service to add a helpful prompt. Edit it freely before sending.",
       "es": "Elegí un servicio para cargar una guía inicial. Podés editarla antes de enviar."
     },
+    "formPrivacy": {
+      "en": "By sending this form, you ask us to use your details to respond. EmailJS delivers the message to our inbox; see our <a href=\"./policy.html\">Privacy Notice</a> for providers, storage and your rights.",
+      "es": "Al enviar el formulario, nos pedís que usemos tus datos para responderte. EmailJS entrega el mensaje a nuestro correo; consultá el <a href=\"./policy.html\">Aviso de Privacidad</a> para conocer proveedores, conservación y tus derechos."
+    },
     "serviceLabel": { "en": "What would you like to build?", "es": "¿Qué te gustaría crear?" },
     "selectService": { "en": "Choose a service", "es": "Elegí un servicio" },
     "phName": { "en": "Your name", "es": "Tu nombre" },
     "phEmail": { "en": "Your email", "es": "Tu email" },
+    "nameLabel": { "en": "Your name", "es": "Tu nombre" },
+    "emailLabel": { "en": "Your email", "es": "Tu email" },
+    "messageLabel": { "en": "Project details", "es": "Detalles del proyecto" },
     "phMessage": {
       "en": "Tell us the goal, key features, audience, references and ideal timeframe. Start wherever you like.",
       "es": "Contanos el objetivo, las funciones clave, el público, referencias y el plazo que tenés en mente. Empezá por donde quieras."
@@ -423,101 +454,128 @@
     }
   },
   "policy": {
-    "title": { "en": "Privacy Policy | FSTail Solutions", "es": "Política de Privacidad | FSTail Solutions" },
+    "title": { "en": "Privacy Notice | FSTail Solutions", "es": "Aviso de Privacidad | FSTail Solutions" },
     "metaDesc": {
-      "en": "Learn how FSTail Solutions protects and manages your personal data.",
-      "es": "Conocé cómo FSTail Solutions protege y gestiona tus datos personales."
+      "en": "How FSTail Solutions uses contact details, third-party services and local browser storage.",
+      "es": "Cómo FSTail Solutions usa datos de contacto, servicios externos y almacenamiento local del navegador."
     },
-    "pageTitle": { "en": "Privacy Policy", "es": "Política de Privacidad" },
-    "label": { "en": "Transparency first", "es": "Transparencia primero" },
+    "pageTitle": { "en": "Privacy Notice", "es": "Aviso de Privacidad" },
+    "label": { "en": "Clear data practices", "es": "Datos, con claridad" },
     "headline": {
-      "en": "Privacy<br><em style=\"font-style:italic;color:var(--clr-accent);\">Policy</em>",
-      "es": "Política de<br><em style=\"font-style:italic;color:var(--clr-accent);\">Privacidad</em>"
+      "en": "Privacy<br><em style=\"font-style:italic;color:var(--clr-accent);\">Notice</em>",
+      "es": "Aviso de<br><em style=\"font-style:italic;color:var(--clr-accent);\">Privacidad</em>"
     },
     "intro": {
-      "en": "At FSTail Solutions we respect your privacy and protect your personal data with the utmost care. Data you provide through forms, email or WhatsApp is used exclusively to respond to your inquiries and provide our services.",
-      "es": "En FSTail Solutions respetamos tu privacidad y protegemos tus datos personales con el máximo cuidado. Los datos que nos brindás por formularios, email o WhatsApp se usan exclusivamente para responder tus consultas y prestar nuestros servicios."
+      "en": "This notice explains how the individuals operating under the FSTail Solutions name handle information when you browse the site, contact us or request services.",
+      "es": "Este aviso explica cómo las personas que trabajan bajo el nombre FSTail Solutions tratan la información cuando navegás el sitio, nos contactás o solicitás un servicio."
     },
-    "hWhat": { "en": "What data do we collect?", "es": "¿Qué datos recopilamos?" },
-    "what1": { "en": "Full name, when you contact us voluntarily.", "es": "Nombre completo, cuando nos contactás de forma voluntaria." },
-    "what2": { "en": "Email address, to reply to you.", "es": "Dirección de email, para responderte." },
-    "what3": { "en": "Phone or WhatsApp number, if you provide it.", "es": "Teléfono o WhatsApp, si lo indicás." },
-    "what4": { "en": "Messages or inquiries you send through our forms.", "es": "Mensajes o consultas que enviás por nuestros formularios." },
-    "hHow": { "en": "How do we use your data?", "es": "¿Cómo usamos tus datos?" },
-    "how1": { "en": "To respond to your inquiries and manage the contracted service.", "es": "Para responder tus consultas y gestionar el servicio contratado." },
-    "how2": { "en": "To send you information related to your project (never spam).", "es": "Para enviarte información relacionada a tu proyecto (nunca spam)." },
-    "how3": { "en": "We do not share your data with third parties without your explicit consent.", "es": "No compartimos tus datos con terceros sin tu consentimiento explícito." },
-    "how4": { "en": "We do not sell or rent any personal data.", "es": "No vendemos ni alquilamos ningún dato personal." },
-    "hRights": { "en": "Your rights", "es": "Tus derechos" },
-    "right1": { "en": "You may request deletion or modification of your data at any time.", "es": "Podés solicitar la eliminación o modificación de tus datos en cualquier momento." },
-    "right2": { "en": "You may request a copy of the data we hold about you.", "es": "Podés solicitar una copia de los datos que tenemos sobre vos." },
-    "right3": {
-      "en": "To exercise these rights, write to us at fstailsolution@gmail.com.",
-      "es": "Para ejercer estos derechos, escribinos a fstailsolution@gmail.com."
+    "whoTitle": { "en": "Who is responsible?", "es": "¿Quién es responsable?" },
+    "whoText": {
+      "en": "FSTail Solutions is a trade name, not a separate incorporated company. Services are provided by Nahuel Pierini and Anaclara Ferrando as individuals in Santa Fe, Argentina. Contact fstailsolution@gmail.com for privacy requests; the residential street address is not a public service location.",
+      "es": "FSTail Solutions es un nombre comercial, no una sociedad constituida por separado. Los servicios los prestan Nahuel Pierini y Anaclara Ferrando a título personal desde Santa Fe, Argentina. Para consultas de privacidad, escribí a fstailsolution@gmail.com; el domicilio residencial no es un lugar de atención al público."
     },
-    "updated": { "en": "Last updated: 19/08/2025", "es": "Última actualización: 19/08/2025" }
+    "dataTitle": { "en": "Information we receive", "es": "Información que recibimos" },
+    "data1": {
+      "en": "Contact form: name, email address, selected service and the project message you submit.",
+      "es": "Formulario: nombre, email, servicio elegido y mensaje sobre el proyecto."
+    },
+    "data2": {
+      "en": "Email or WhatsApp: the contact details and message you choose to send.",
+      "es": "Email o WhatsApp: los datos de contacto y el mensaje que decidas enviar."
+    },
+    "data3": {
+      "en": "Basic technical request data may be handled by the hosting, content-delivery and form providers needed to load the site and deliver a message.",
+      "es": "Los proveedores de alojamiento, distribución de contenido y formularios pueden tratar datos técnicos básicos necesarios para cargar el sitio y entregar un mensaje."
+    },
+    "useTitle": { "en": "Purposes and service providers", "es": "Finalidad y proveedores" },
+    "use1": {
+      "en": "We use contact details to reply, prepare quotes, communicate about an agreed project and keep records required for service or legal obligations. We do not sell personal data or use this form for promotional mailing lists.",
+      "es": "Usamos los datos de contacto para responder, preparar presupuestos, comunicarnos sobre un proyecto acordado y conservar registros necesarios para el servicio u obligaciones legales. No vendemos datos personales ni usamos este formulario para listas promocionales."
+    },
+    "use2": {
+      "en": "EmailJS processes the form fields and sends them to our inbox. According to <a href=\"https://www.emailjs.com/legal/privacy-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">its published privacy policy</a>, account request data may be retained for 30 days and its service servers are in the United States; mailbox retention is controlled separately by the email provider.",
+      "es": "EmailJS procesa los campos del formulario y los envía a nuestro correo. Según <a href=\"https://www.emailjs.com/legal/privacy-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">su política publicada</a>, los datos de solicitudes pueden conservarse 30 días y sus servidores están en Estados Unidos; el proveedor de correo controla por separado la conservación de los mensajes."
+    },
+    "use3": {
+      "en": "GitHub Pages hosts this site; jsDelivr serves the EmailJS browser library; Google Fonts supplies typefaces. WhatsApp is an external option you may choose to contact us. Those providers may process connection data under their own privacy terms.",
+      "es": "GitHub Pages aloja este sitio; jsDelivr sirve la biblioteca web de EmailJS; Google Fonts entrega las tipografías. WhatsApp es una opción externa que podés elegir para contactarnos. Esos proveedores pueden tratar datos de conexión según sus propias políticas."
+    },
+    "storageTitle": { "en": "Cookies and browser storage", "es": "Cookies y almacenamiento del navegador" },
+    "storageText": {
+      "en": "The public site does not intentionally use advertising or analytics cookies. It stores your language choice and the last time the offers dialog appeared in browser localStorage; those preferences remain on your device and can be cleared in browser settings. External providers may use their own technologies when you visit or interact with them.",
+      "es": "El sitio público no usa intencionalmente cookies de publicidad ni de analítica. Guarda en localStorage el idioma elegido y cuándo apareció por última vez el cuadro de ofertas; esas preferencias quedan en tu dispositivo y podés borrarlas desde el navegador. Los proveedores externos pueden usar sus propias tecnologías cuando los visitás o interactuás con ellos."
+    },
+    "retentionTitle": { "en": "Retention and your rights", "es": "Conservación y tus derechos" },
+    "retentionText": {
+      "en": "We keep inquiries only as long as needed to respond, provide an agreed service and meet applicable record-keeping duties. We do not set a fixed public deletion period for inbox records; EmailJS activity data and email copies may follow separate provider retention settings.",
+      "es": "Conservamos las consultas solo durante el tiempo necesario para responder, prestar un servicio acordado y cumplir obligaciones de registro aplicables. No publicamos un plazo fijo de eliminación para los mensajes del correo; los registros de actividad de EmailJS y las copias de email pueden tener plazos distintos según cada proveedor."
+    },
+    "rights1": {
+      "en": "You may ask to access, correct, update or delete personal information, subject to applicable law and records that must be retained.",
+      "es": "Podés solicitar acceso, rectificación, actualización o supresión de tus datos personales, sujeto a la ley aplicable y a los registros que deban conservarse."
+    },
+    "rights2": {
+      "en": "Send requests to fstailsolution@gmail.com. Argentina's <a href=\"https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion\" target=\"_blank\" rel=\"noopener noreferrer\">Personal Data Protection Law 25,326</a> applies where relevant; rights for people in the United States depend on applicable federal and state law.",
+      "es": "Enviá las solicitudes a fstailsolution@gmail.com. Cuando corresponda, rige la <a href=\"https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion\" target=\"_blank\" rel=\"noopener noreferrer\">Ley 25.326 de Protección de Datos Personales</a>; los derechos de personas en Estados Unidos dependen de la legislación federal y estatal aplicable."
+    },
+    "updated": { "en": "Last updated: December 1, 2026", "es": "Última actualización: 1 de diciembre de 2026" }
   },
   "terms": {
-    "title": { "en": "Terms & Conditions | FSTail Solutions", "es": "Términos y Condiciones | FSTail Solutions" },
+    "title": { "en": "Service Terms | FSTail Solutions", "es": "Términos del Servicio | FSTail Solutions" },
     "metaDesc": {
-      "en": "Terms and conditions of use for FSTail Solutions services.",
-      "es": "Términos y condiciones de uso de los servicios de FSTail Solutions."
+      "en": "Terms for remote web development and digital services by FSTail Solutions.",
+      "es": "Condiciones para servicios digitales y desarrollo web remoto de FSTail Solutions."
     },
-    "pageTitle": { "en": "Terms & Conditions", "es": "Términos y Condiciones" },
-    "label": { "en": "Terms of use", "es": "Términos de uso" },
+    "pageTitle": { "en": "Service Terms", "es": "Términos del Servicio" },
+    "label": { "en": "Clear project agreements", "es": "Acuerdos de proyecto claros" },
     "headline": {
-      "en": "Terms &amp;<br><em style=\"font-style:italic;color:var(--clr-accent);\">Conditions</em>",
-      "es": "Términos y<br><em style=\"font-style:italic;color:var(--clr-accent);\">Condiciones</em>"
+      "en": "Service<br><em style=\"font-style:italic;color:var(--clr-accent);\">Terms</em>",
+      "es": "Términos del<br><em style=\"font-style:italic;color:var(--clr-accent);\">Servicio</em>"
     },
     "intro": {
-      "en": "By using FSTail Solutions services and products, you accept the following terms and conditions. We recommend reading them carefully before hiring any service.",
-      "es": "Al usar los servicios y productos de FSTail Solutions, aceptás los siguientes términos y condiciones. Te recomendamos leerlos con atención antes de contratar cualquier servicio."
+      "en": "These terms describe the website and the framework for project proposals. A project-specific written proposal accepted by both sides controls its scope and commercial details; mandatory consumer rights are not waived.",
+      "es": "Estos términos describen el sitio y el marco para las propuestas de proyectos. Una propuesta escrita específica, aceptada por ambas partes, define el alcance y las condiciones comerciales; no se renuncian derechos obligatorios de consumidores."
     },
-    "hIp": { "en": "Intellectual property", "es": "Propiedad intelectual" },
-    "ip1": {
-      "en": "Contents and designs are property of FSTail Solutions, unless a specific written agreement states otherwise.",
-      "es": "Los contenidos y diseños son propiedad de FSTail Solutions, salvo acuerdo escrito específico en contrario."
+    "providerTitle": { "en": "Who provides the service?", "es": "¿Quién presta el servicio?" },
+    "providerText": {
+      "en": "FSTail Solutions is a trade name, not a registered company or separate legal entity. The services are offered by Nahuel Pierini and Anaclara Ferrando as individuals. The accepted proposal or invoice must identify the contracting provider(s); do not treat the brand as a corporation.",
+      "es": "FSTail Solutions es un nombre comercial, no una empresa registrada ni una persona jurídica separada. Los servicios los ofrecen Nahuel Pierini y Anaclara Ferrando a título personal. La propuesta aceptada o el comprobante debe identificar a quien contrata; la marca no debe considerarse una sociedad."
     },
-    "ip2": {
-      "en": "Once the project is delivered and paid for, the client has full rights of use over it.",
-      "es": "Una vez entregado y abonado el proyecto, el cliente tiene plenos derechos de uso sobre el mismo."
+    "proposalTitle": { "en": "Written project proposal", "es": "Propuesta escrita del proyecto" },
+    "proposalText": {
+      "en": "Before work begins, the proposal should state deliverables, exclusions, milestones, schedule, price and currency, applicable taxes, payment terms, revision rounds, cancellation/refund terms, support, and intellectual-property or source-code rights. Website prices are starting references; the accepted proposal controls the final scope and price.",
+      "es": "Antes de empezar, la propuesta debe indicar entregables, exclusiones, etapas, plazos, precio y moneda, impuestos aplicables, pagos, rondas de revisión, cancelación/reembolsos, soporte y derechos de propiedad intelectual o código fuente. Los precios del sitio son referencias iniciales; la propuesta aceptada define alcance y precio finales."
     },
-    "ip3": {
-      "en": "Source code may be shared under a specific agreement.",
-      "es": "El código fuente puede compartirse bajo un acuerdo específico."
-    },
-    "hClient": { "en": "Client responsibilities", "es": "Responsabilidades del cliente" },
+    "clientTitle": { "en": "Client responsibilities", "es": "Responsabilidades del cliente" },
     "client1": {
-      "en": "The user agrees to provide truthful, up-to-date and complete information.",
-      "es": "El usuario se compromete a brindar información veraz, actualizada y completa."
+      "en": "Provide accurate project information, timely feedback and content you have permission to use.",
+      "es": "Brindar información correcta del proyecto, responder en los plazos acordados y aportar contenido que tengas derecho a usar."
     },
     "client2": {
-      "en": "The client is responsible for the content they request to publish on the site.",
-      "es": "El cliente es responsable del contenido que solicita publicar en el sitio."
+      "en": "The client remains responsible for the legality, accuracy, accessibility and privacy practices of content and data on their own website unless the accepted proposal expressly includes that work.",
+      "es": "El cliente conserva la responsabilidad por la legalidad, exactitud, accesibilidad y prácticas de privacidad del contenido y los datos de su propio sitio, salvo que la propuesta aceptada incluya expresamente ese trabajo."
     },
-    "client3": {
-      "en": "Payment for plans is agreed upon in advance through a formal quote.",
-      "es": "El pago de los planes se acuerda de antemano mediante un presupuesto formal."
+    "ipTitle": { "en": "Intellectual property and third-party services", "es": "Propiedad intelectual y servicios externos" },
+    "ipText": {
+      "en": "The proposal must specify ownership or licence rights, source-code delivery and any reusable tools. Open-source components, fonts, hosting, payment, messaging and other third-party services remain subject to their own licences and terms; external service fees are included only if the proposal says so.",
+      "es": "La propuesta debe definir titularidad o licencia, entrega del código fuente y herramientas reutilizables. Los componentes de código abierto, tipografías, alojamiento, pagos, mensajería y otros servicios de terceros se rigen por sus propias licencias y términos; sus costos solo se incluyen si la propuesta lo indica."
     },
-    "hLimits": { "en": "Limitations", "es": "Limitaciones" },
-    "limit1": {
-      "en": "Services offered may vary and are subject to availability and schedule.",
-      "es": "Los servicios ofrecidos pueden variar y están sujetos a disponibilidad y agenda."
+    "resultsTitle": { "en": "Results, maintenance and accessibility", "es": "Resultados, mantenimiento y accesibilidad" },
+    "resultsText": {
+      "en": "Search rankings, sales, third-party platform availability and regulatory approval depend on factors outside a developer's control and are not guaranteed. Maintenance, accessibility testing and legal/compliance reviews are included only when specified in the accepted proposal. Nothing here limits rights or remedies that cannot legally be excluded.",
+      "es": "El posicionamiento en buscadores, las ventas, la disponibilidad de plataformas de terceros y las aprobaciones regulatorias dependen de factores ajenos al desarrollador y no se garantizan. El mantenimiento, las pruebas de accesibilidad y las revisiones legales/de cumplimiento solo se incluyen si la propuesta aceptada lo indica. Nada de lo aquí expuesto limita derechos o remedios que legalmente no puedan excluirse."
     },
-    "limit2": {
-      "en": "FSTail Solutions is not responsible for misuse of information published on client sites.",
-      "es": "FSTail Solutions no se responsabiliza por el mal uso de la información publicada en sitios de clientes."
+    "accessibilityTitle": { "en": "Website accessibility", "es": "Accesibilidad del sitio" },
+    "accessibilityText": {
+      "en": "The site includes skip links, keyboard focus indicators, labelled forms, higher-contrast text and reduced-motion support. It has not had an independent WCAG 2.2 conformance audit, so no certification is claimed. If you encounter a barrier, email <a href=\"mailto:fstailsolution@gmail.com\">fstailsolution@gmail.com</a>; we will try to provide an accessible alternative.",
+      "es": "El sitio incluye enlaces para saltar al contenido, foco visible para teclado, formularios etiquetados, mayor contraste y soporte para reducir movimiento. No tuvo una auditoría independiente de conformidad con WCAG 2.2, por lo que no afirmamos estar certificados. Si encontrás una barrera, escribí a <a href=\"mailto:fstailsolution@gmail.com\">fstailsolution@gmail.com</a>; intentaremos ofrecer una alternativa accesible."
     },
-    "limit3": {
-      "en": "Delivery times are estimates and may vary depending on project complexity.",
-      "es": "Los plazos de entrega son estimativos y pueden variar según la complejidad del proyecto."
+    "lawTitle": { "en": "Applicable law and contact", "es": "Ley aplicable y contacto" },
+    "lawText": {
+      "en": "The accepted proposal should state the applicable law and dispute process, subject to any mandatory consumer protections. Questions or complaints: fstailsolution@gmail.com. Services are delivered remotely from Santa Fe, Argentina; there is no public office at the residential address.",
+      "es": "La propuesta aceptada debe indicar la ley aplicable y el mecanismo de resolución de conflictos, respetando las protecciones obligatorias de consumidores. Consultas o reclamos: fstailsolution@gmail.com. Los servicios se prestan a distancia desde Santa Fe, Argentina; el domicilio residencial no es una oficina de atención al público."
     },
-    "hContact": { "en": "Contact", "es": "Contacto" },
-    "contactText": {
-      "en": "For questions or complaints related to these terms, write to us at fstailsolution@gmail.com.",
-      "es": "Para consultas o reclamos relacionados con estos términos, escribinos a fstailsolution@gmail.com."
-    },
-    "updated": { "en": "Last updated: 19/08/2025", "es": "Última actualización: 19/08/2025" }
+    "updated": { "en": "Last updated: December 1, 2026", "es": "Última actualización: 1 de diciembre de 2026" }
   },
   "blog": {
     "title": { "en": "Blog | FSTail Solutions", "es": "Blog | FSTail Solutions" },

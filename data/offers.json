@@ -2,10 +2,7 @@
   "currency": {
     "international": "USD",
     "argentina": "ARS",
-    "arsPerUsd": 1535,
-    "arsRounding": 1000,
-    "rateSource": "https://www.bna.com.ar/Personas",
-    "rateUpdated": "2026-10-12"
+    "arsRounding": 1000
   },
   "popup": {
     "enabled": true,
@@ -20,9 +17,9 @@
       "es": "Landing page",
       "discount": { "active": true, "percent": 40 },
       "plans": [
-        { "id": "landing-basic", "name": "Basic", "price": 90 },
-        { "id": "landing-standard", "name": "Standard", "price": 160 },
-        { "id": "landing-professional", "name": "Professional", "price": 260 }
+        { "id": "landing-basic", "name": "Basic", "price": 167, "priceARS": 138000 },
+        { "id": "landing-standard", "name": "Standard", "price": 300, "priceARS": 246000 },
+        { "id": "landing-professional", "name": "Professional", "price": 500, "priceARS": 399000 }
       ]
     },
     "maintenance": {
@@ -30,9 +27,9 @@
       "es": "Mantenimiento web",
       "discount": { "active": true, "percent": 40 },
       "plans": [
-        { "id": "maintenance-basic", "name": "Basic", "price": 15, "period": "month" },
-        { "id": "maintenance-standard", "name": "Standard", "price": 35, "period": "month" },
-        { "id": "maintenance-complete", "name": "Complete", "price": 65, "period": "month" }
+        { "id": "maintenance-basic", "name": "Basic", "price": 12, "priceARS": 23000, "period": "month" },
+        { "id": "maintenance-standard", "name": "Standard", "price": 25, "priceARS": 54000, "period": "month" },
+        { "id": "maintenance-complete", "name": "Complete", "price": 50, "priceARS": 100000, "period": "month" }
       ]
     },
     "full-website": {
@@ -40,9 +37,9 @@
       "es": "Sitio web completo",
       "discount": { "active": true, "percent": 75 },
       "plans": [
-        { "id": "full-basic", "name": "Basic", "price": 220 },
-        { "id": "full-standard", "name": "Standard", "price": 400 },
-        { "id": "full-professional", "name": "Professional", "price": 700 }
+        { "id": "full-basic", "name": "Basic", "price": 1200, "priceARS": 338000 },
+        { "id": "full-standard", "name": "Standard", "price": 2000, "priceARS": 614000 },
+        { "id": "full-professional", "name": "Professional", "price": 3200, "priceARS": 1075000 }
       ]
     },
     "catalog-store": {
@@ -50,7 +47,7 @@
       "es": "Catálogo de productos / tienda online",
       "discount": { "active": true, "percent": 75 },
       "plans": [
-        { "id": "catalog-store-entry", "name": "Catalog launch", "price": 350 }
+        { "id": "catalog-store-entry", "name": "Catalog launch", "price": 1600, "priceARS": 537000 }
       ]
     },
     "dashboard-crm": {
@@ -58,7 +55,7 @@
       "es": "Dashboard, CRM o panel administrativo",
       "discount": { "active": true, "percent": 80 },
       "plans": [
-        { "id": "dashboard-crm-entry", "name": "Custom dashboard", "price": 550 }
+        { "id": "dashboard-crm-entry", "name": "Custom dashboard", "price": 1200, "priceARS": 844000 }
       ]
     },
     "desktop-app": {
@@ -66,7 +63,7 @@
       "es": "Aplicación de escritorio (Electron)",
       "discount": { "active": true, "percent": 80 },
       "plans": [
-        { "id": "desktop-app-entry", "name": "Desktop app", "price": 850 }
+        { "id": "desktop-app-entry", "name": "Desktop app", "price": 2400, "priceARS": 1305000 }
       ]
     }
   }

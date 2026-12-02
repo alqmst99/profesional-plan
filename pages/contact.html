@@ -14,13 +14,14 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body class="secondary-page-bg">
+  <a class="skip-link" href="#main-content" data-i18n="common.skipToMain">Skip to main content</a>
 
   <header class="secondary-page-header">
     <div class="secondary-page-header-content">
       <img src="../assets/images/logo-official.png" alt="Logo FSTail">
       <span class="secondary-page-title" data-i18n="contact.pageTitle">Contact</span>
       <div style="display:flex;align-items:center;gap:0.75rem;">
-        <div class="lang-toggle" role="group" aria-label="Language">
+        <div class="lang-toggle" role="group" aria-label="Language" data-i18n-aria="common.language">
           <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
           <button type="button" data-lang="es" aria-pressed="false">ES</button>
         </div>
@@ -29,7 +30,7 @@
     </div>
   </header>
 
-  <main class="secondary-page-main" style="max-width:960px;">
+  <main class="secondary-page-main" id="main-content" tabindex="-1" style="max-width:960px;">
 
     <section class="secondary-page-section">
       <p class="section-label" style="margin-bottom:1rem;" data-i18n="contact.label">Start your project</p>
@@ -58,12 +59,15 @@
       <h2 class="secondary-page-h2" data-i18n="contact.formTitle">Tell us about your project</h2>
       <p data-i18n="contact.formIntro">Choose a service to add a helpful prompt. Edit it freely before sending.</p>
       <form id="landingForm" class="secondary-page-form" novalidate>
+        <label class="contact-field-label" for="name" data-i18n="contact.nameLabel">Your name</label>
         <input type="text" name="name" id="name" placeholder="Your name" data-i18n-placeholder="contact.phName" required autocomplete="name">
+        <label class="contact-field-label" for="email" data-i18n="contact.emailLabel">Your email</label>
         <input type="email" name="email" id="email" placeholder="Your email" data-i18n-placeholder="contact.phEmail" required autocomplete="email">
         <label class="contact-field-label" for="projectService" data-i18n="contact.serviceLabel">What would you like to build?</label>
         <select name="project_service" id="projectService" required>
           <option value="" selected disabled data-i18n="contact.selectService">Choose a service</option>
         </select>
+        <label class="contact-field-label" for="message" data-i18n="contact.messageLabel">Project details</label>
         <textarea name="message" id="message" placeholder="What kind of project do you need? Tell us the details." data-i18n-placeholder="contact.phMessage" required rows="5"></textarea>
         <div class="contact-form-actions">
           <button type="submit" class="btn-primary" id="sendBtn">
@@ -74,19 +78,20 @@
         </div>
         <div id="formMsg" role="status" aria-live="polite"></div>
       </form>
+      <p class="contact-email-note" data-i18n-html="contact.formPrivacy">By sending this form, you ask us to use your details to respond. EmailJS delivers the message to our inbox; see our <a href="./policy.html">Privacy Notice</a> for providers, storage and your rights.</p>
     </section>
 
   </main>
 
   <footer class="secondary-page-footer">
-    <p data-i18n="common.footerCopy">© 2025 FSTail Solutions — All rights reserved.</p>
+    <p data-i18n="common.footerCopy">© 2026 FSTail Solutions — All rights reserved.</p>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
   <script src="../emailjs.js" defer></script>
   <script src="../main.js" defer></script>
-  <script src="../js/i18n.js" defer></script>
-  <script src="../js/offers.js?v=4" defer></script>
+  <script src="../js/i18n.js?v=6" defer></script>
+  <script src="../js/offers.js?v=5" defer></script>
   <script src="../js/contact.js?v=2" defer></script>
 </body>
 </html>

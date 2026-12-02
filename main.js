@@ -33,7 +33,15 @@ document.addEventListener('DOMContentLoaded', () => {
     hamburger.addEventListener('click', () => {
       const isOpen = mobileNav.classList.toggle('open');
       hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
       document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && mobileNav.classList.contains('open')) {
+        window.closeMobileNav();
+        hamburger.focus();
+      }
     });
   }
 
@@ -66,7 +74,10 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── CLOSE MOBILE NAV (exported for onclick in HTML) ── */
   window.closeMobileNav = () => {
     if (mobileNav) mobileNav.classList.remove('open');
-    if (hamburger) hamburger.classList.remove('open');
+    if (hamburger) {
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    }
     document.body.style.overflow = '';
   };
 
