@@ -58,8 +58,8 @@
       "es": "FSTail Solutions — Desarrollo Web en Argentina y Estados Unidos"
     },
     "metaDesc": {
-      "en": "Remote web development, online catalogs and digital services for businesses in Argentina and the United States.",
-      "es": "Desarrollo web remoto, catálogos online y soluciones digitales para negocios de Argentina y Estados Unidos."
+      "en": "Remote web development, accessibility, website audits and digital services for businesses in Argentina and the United States.",
+      "es": "Desarrollo web remoto, accesibilidad, auditorías de sitios y soluciones digitales para negocios de Argentina y Estados Unidos."
     },
     "heroEyebrow": { "en": "Santa Fe, Argentina", "es": "Santa Fe, Argentina" },
     "heroHeadline": {
@@ -199,8 +199,8 @@
       "es": "Tiendas online y catálogos para emprendedores | FSTail Solutions"
     },
     "metaDesc": {
-      "en": "Remote online store, website and maintenance services for businesses in Argentina and the United States.",
-      "es": "Tiendas online, sitios web y mantenimiento remoto para negocios de Argentina y Estados Unidos."
+      "en": "Remote website development, landing pages, online catalogs, dashboards and maintenance for businesses in Argentina and the United States.",
+      "es": "Desarrollo web remoto, landing pages, catálogos online, dashboards y mantenimiento para negocios de Argentina y Estados Unidos."
     },
     "label": { "en": "Our services", "es": "Nuestros servicios" },
     "heroTitle": {
@@ -221,12 +221,20 @@
       "es": "Argentina: Santa Fe, Buenos Aires y su área metropolitana, Córdoba, Rosario, Mendoza, La Plata, Mar del Plata y Tucumán."
     },
     "areaUnitedStates": {
-      "en": "United States: Colorado Springs; the Austin–San Antonio corridor (New Braunfels and Kyle); Dallas–Fort Worth (Celina, Prosper and McKinney); Orlando (Winter Garden and Clermont); Raleigh (Apex and Wake Forest); and Indianapolis.",
-      "es": "Estados Unidos: Colorado Springs; el corredor Austin–San Antonio (New Braunfels y Kyle); Dallas–Fort Worth (Celina, Prosper y McKinney); Orlando (Winter Garden y Clermont); Raleigh (Apex y Wake Forest); e Indianápolis."
+      "en": "United States: priority remote markets include Colorado Springs, Jacksonville, Fort Myers, Lakeland–Winter Haven, Port St. Lucie, St. George, Myrtle Beach, Wilmington, Spartanburg, Knoxville, Oklahoma City and the Austin–San Antonio, Dallas–Fort Worth, Orlando, Raleigh and Indianapolis metros.",
+      "es": "Estados Unidos: mercados prioritarios de atención remota: Colorado Springs, Jacksonville, Fort Myers, Lakeland–Winter Haven, Port St. Lucie, St. George, Myrtle Beach, Wilmington, Spartanburg, Knoxville, Oklahoma City y las áreas de Austin–San Antonio, Dallas–Fort Worth, Orlando, Raleigh e Indianápolis."
     },
     "areaRemoteNote": {
       "en": "Projects are delivered remotely from Santa Fe, Argentina. We do not have offices or in-person service locations in these cities.",
       "es": "Los proyectos se realizan de forma remota desde Santa Fe, Argentina. No tenemos oficinas ni atención presencial en estas ciudades."
+    },
+    "accessibilityTitle": {
+      "en": "Public review and accessibility",
+      "es": "Revisión pública y accesibilidad"
+    },
+    "accessibilityNote": {
+      "en": "We review mobile behavior, forms, visible SEO and accessibility basics using publicly available checks. We do not claim WCAG certification unless an independent conformance audit supports it.",
+      "es": "Revisamos comportamiento móvil, formularios, SEO visible y bases de accesibilidad con comprobaciones públicas. No afirmamos certificación WCAG salvo que una auditoría independiente de conformidad la respalde."
     },
     "catalogAlt": {
       "en": "Pet shop online catalog service example",
